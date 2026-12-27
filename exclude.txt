@@ -5,3 +5,31 @@
 
 mailbox.org      # paid German provider; listed by TempMailDetector (ConvertAPI/ca-web#1368)
 vandorp.eu       # Dutch building-services company, Microsoft 365 mail; listed by disposable.github.io
+
+# Privacy relay services. An alias forwards mail to the person's real mailbox, and people use one
+# to keep their main address private. It is not a throwaway inbox.
+
+duck.com         # DuckDuckGo Email Protection; listed by mailchecker, burner-email-providers and TempMailDetector
+mozmail.com      # Firefox Relay; listed by mailchecker and TempMailDetector
+relay.firefox.com  # Firefox Relay, older addresses; listed by mailchecker and TempMailDetector
+passmail.net     # Proton Pass; listed by mailchecker and TempMailDetector
+passinbox.com    # Proton Pass; listed by mailchecker and TempMailDetector
+passfwd.com      # Proton Pass; listed by mailchecker and TempMailDetector
+passmail.com     # Proton Pass; listed by mailchecker and TempMailDetector
+simplelogin.com  # SimpleLogin; listed by mailchecker and TempMailDetector
+simplelogin.co   # SimpleLogin; listed by mailchecker and TempMailDetector
+simplelogin.io   # SimpleLogin; listed by TempMailDetector
+simplelogin.fr   # SimpleLogin; listed by TempMailDetector
+aleeas.com       # SimpleLogin; listed by mailchecker and TempMailDetector
+slmail.me        # SimpleLogin; listed by mailchecker and TempMailDetector
+slmails.com      # SimpleLogin; listed by mailchecker and TempMailDetector
+silomails.com    # SimpleLogin; listed by TempMailDetector
+8alias.com       # SimpleLogin; listed by TempMailDetector
+8shield.net      # SimpleLogin; listed by mailchecker and TempMailDetector
+dralias.com      # SimpleLogin; listed by TempMailDetector
+anonaddy.com     # addy.io; listed by mailchecker, burner-email-providers and TempMailDetector
+anonaddy.me      # addy.io; listed by mailchecker, burner-email-providers and TempMailDetector
+addy.io          # addy.io; listed by mailchecker and TempMailDetector
+addymail.com     # addy.io; listed by TempMailDetector
+4wrd.cc          # addy.io; listed by TempMailDetector
+mailer.me        # addy.io; listed by TempMailDetector
